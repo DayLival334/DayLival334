@@ -17,7 +17,7 @@
 - 🗄️ Mengelola **database MySQL** dan menyelaraskannya dengan struktur data di script
 - 🖥️ Membuat **UI berbasis CEF** (HTML, CSS, JavaScript) untuk antarmuka in-game
 - 🧹 Suka merapikan struktur kode: satu fitur = satu folder = satu set command
-- 📫 Kontak: <!-- ganti dengan kontakmu, mis. Discord: username -->
+- 📫 Website: (https://dayethereal.my.id/)
 
 ---
 
